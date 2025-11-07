@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="card">
+<div class="imgContainer">
+  <img id="portalImg" src="portal-logo.png">
+  <div>
+  </br></br>
+    <form id="loginForm" autocomplete="off">
+      <input id="username" name="username" type="text" required placeholder="Enter Pan" /></br></br>
+
+   
+      <input id="password" name="password" type="password" required placeholder="Enter Password" />
+
+      <div class="actions">
+        <button id="submitBtn" type="submit">Submit</button>
+        <button type="button" id="clear">Clear</button>
+      </div>
+    </form>
+    <div id="msg" class="msg" aria-live="polite"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
